@@ -1,0 +1,88 @@
+{
+  "name": "unblock-wooden-escape",
+  "version": "1.0.0",
+  "description": "UNBLOCK: Wooden Escape - a premium wooden sliding-block puzzle game",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "author": "Unblock Studio",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "preview:lan": "vite preview --host 0.0.0.0 --port 4173 --strictPort",
+    "tunnel": "node scripts/tunnel.mjs 4173",
+    "tunnel:cf": "node scripts/tunnel.mjs 4173 cf",
+    "tunnel:serveo": "node scripts/tunnel.mjs 4173 serveo",
+    "serve:public": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/serve-public.ps1",
+    "deploy:pages": "vite build && wrangler pages deploy dist --project-name unblock-wooden-escape --branch main --commit-dirty=true",
+    "check:mobile": "node scripts/check-mobile.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "levels:generate": "node scripts/generate-levels.mjs",
+    "levels:validate": "node scripts/validate-levels.mjs",
+    "icons": "node scripts/make-icons.mjs",
+    "android:assets": "node scripts/make-android-assets.mjs",
+    "verify:desktop": "node scripts/verify-electron.mjs node_modules/electron/dist/electron.exe .",
+    "desktop": "electron .",
+    "desktop:build": "vite build && electron-builder --win",
+    "cap:sync": "vite build && cap sync android",
+    "cap:open": "cap open android",
+    "android:apk": "vite build && cap sync android && cd android && gradlew.bat assembleDebug && cd .. && node scripts/copy-apk.mjs",
+    "apk:collect": "node scripts/copy-apk.mjs"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/cli": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@cloudflare/vite-plugin": "^1.70.2",
+    "@playwright/test": "^1.49.0",
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8",
+    "jsdom": "^25.0.1",
+    "vite": "^6.0.0",
+    "vitest": "^2.1.8",
+    "wrangler": "^4.169.1"
+  },
+  "build": {
+    "appId": "com.unblockstudio.woodenescape",
+    "productName": "UNBLOCK Wooden Escape",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "build/icon.ico",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "UNBLOCK Wooden Escape"
+    }
+  },
+  "dependencies": {
+    "@capacitor/app": "^7.1.2"
+  }
+}

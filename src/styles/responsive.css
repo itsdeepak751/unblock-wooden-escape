@@ -1,0 +1,225 @@
+/* =========================================================================
+   Responsive behaviour: desktop, tablet, phone portrait & landscape
+   ========================================================================= */
+
+@media (max-width: 980px) {
+  .home {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 4px 0 20px;
+  }
+
+  .home__brand { text-align: center; }
+  .home__brand .wordmark,
+  .home__brand .logo-sub { justify-content: center; }
+  .home__brand .logo-sub::before { display: block; }
+  .home__tagline { margin-left: auto; margin-right: auto; }
+  .home__progress { margin: 0 auto; }
+  .home__panel { justify-self: center; max-width: 480px; }
+  .puzzle-art { display: none; }
+
+  .settings-grid { grid-template-columns: 1fr; }
+  .stats-columns { grid-template-columns: 1fr; }
+  .daily-layout { grid-template-columns: 1fr; }
+  .editor-layout { grid-template-columns: 1fr; }
+  .editor-side { max-width: 560px; width: 100%; margin: 0 auto; }
+  .stat-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 700px) {
+  .screen {
+    padding-left: calc(14px + var(--safe-left));
+    padding-right: calc(14px + var(--safe-right));
+    padding-top: calc(12px + var(--safe-top));
+    padding-bottom: calc(14px + var(--safe-bottom));
+  }
+
+  .topbar { margin-bottom: 14px; gap: 9px; }
+  .topbar__title h1 { font-size: 20px; }
+  .icon-btn { width: 42px; height: 42px; }
+
+  .level-grid { grid-template-columns: repeat(auto-fill, minmax(62px, 1fr)); gap: 7px; }
+  .level-tile { border-radius: 11px; }
+
+  .levels-summary { padding: 11px 13px; gap: 13px; }
+
+  .menu-btn { min-height: 58px; }
+  .home__panel { max-width: 100%; }
+
+  .game-main { gap: 10px; }
+  .game-hud { gap: 6px; }
+  .hud-card { padding: 7px 9px; gap: 7px; border-radius: 10px; }
+  .hud-card .icon { width: 15px; height: 15px; }
+  .hud-card__label { font-size: 8px; letter-spacing: 0.1em; }
+  .hud-card__value { font-size: 14px; }
+
+  .game-top { margin-bottom: 8px; gap: 6px; }
+  .game-top .icon-btn { width: 40px; height: 40px; }
+
+  .board-wrap { padding-right: 26px; }
+  .board { --frame: 11px; }
+
+  .game-main .board-wrap { width: min(100%, 560px, calc(100dvh - 308px)); min-width: 260px; }
+
+  .control { min-width: 44px; font-size: 9px; }
+  .control .icon-btn { border-radius: 12px; }
+
+  .settings-card { padding: 15px 16px; }
+  .modal-card { padding: 24px 20px 20px; border-radius: 22px; }
+  .modal-head h2 { font-size: 22px; }
+  .modal-actions--row > .btn { flex: 1 1 130px; }
+  .victory-grid { gap: 6px; }
+
+  .stat-cards { gap: 8px; }
+  .stat-card { padding: 11px; }
+  .achievement-grid { grid-template-columns: 1fr; }
+
+  .daily-hero { padding: 20px 18px; }
+  .daily-hero h1 { font-size: 26px; }
+  .daily-strip { gap: 4px; }
+  .daily-day { padding: 6px 1px; }
+
+  .editor-tools { gap: 5px; }
+  .tool { min-height: 36px; padding: 5px 9px; font-size: 10.5px; }
+
+  .board-meta { font-size: 10.5px; }
+}
+
+@media (max-width: 420px) {
+  .wordmark { font-size: 40px; letter-spacing: 0.08em; }
+  .logo-sub { letter-spacing: 0.3em; font-size: 9.5px; gap: 8px; }
+  .home__tagline { font-size: 12.5px; }
+
+  .level-grid { grid-template-columns: repeat(4, 1fr); }
+
+  .game-hud { width: 100%; }
+  .hud-card .icon { display: none; }
+  .hud-card { justify-content: center; }
+
+  .game-main .board-wrap { width: min(100%, calc(100dvh - 300px)); }
+  .board-wrap { padding-right: 24px; }
+
+  .victory-stat__value { font-size: 15px; }
+  .victory-stars { gap: 4px; }
+
+  .settings-actions .btn { flex: 1 1 100%; }
+
+  .editor-side .card { padding: 13px; }
+}
+
+/* Landscape phones: put stats and controls beside the board. */
+@media (orientation: landscape) and (max-height: 620px) and (max-width: 1000px) {
+  .screen {
+    padding-top: calc(8px + var(--safe-top));
+    padding-bottom: calc(8px + var(--safe-bottom));
+  }
+
+  .game-screen .screen__inner { max-width: 980px; }
+
+  .game-top { max-width: 100%; margin-bottom: 6px; }
+  .game-top__info h1 { font-size: 17px; }
+
+  .game-main {
+    display: grid;
+    grid-template-columns: minmax(0, auto) minmax(160px, 230px);
+    grid-template-rows: auto auto 1fr;
+    grid-template-areas:
+      "board hud"
+      "board controls"
+      "board footer";
+    gap: 10px 20px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .game-hud {
+    grid-area: hud;
+    grid-template-columns: 1fr;
+    width: 100%;
+    gap: 6px;
+  }
+
+  .board-stage {
+    grid-area: board;
+    height: 100%;
+    align-items: center;
+  }
+
+  .game-main .board-wrap {
+    width: min(52vw, calc(100dvh - 92px));
+    height: auto;
+    padding-right: 28px;
+    display: flex;
+    align-items: center;
+  }
+
+  .game-main .board { width: 100%; }
+
+  .controls {
+    grid-area: controls;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding-top: 0;
+  }
+
+  .control { min-width: 42px; }
+  .control .icon-btn { width: 42px; height: 42px; }
+  .control span { display: none; }
+
+  .game-footer { grid-area: footer; min-height: 18px; font-size: 10px; }
+
+  .game-hud { margin-top: 0; }
+  .hud-card { padding: 5px 8px; }
+  .hud-card__value { font-size: 13px; }
+
+  /* Short landscape screens: keep the whole victory dialog readable without
+     hiding its title behind a scroll position. */
+  .modal-card { padding: 14px 16px 12px; }
+  .modal-head { margin-bottom: 6px; }
+  .modal-head h2 { font-size: 20px; }
+  .modal-card--victory .victory-emblem,
+  .modal-card--victory .victory-sub { display: none; }
+  .victory-stars { margin: 2px 0; }
+  .victory-stars .icon { width: 30px; height: 30px; }
+  .victory-grid { margin-top: 8px; gap: 6px; }
+  .victory-stat { padding: 6px 4px; }
+  .victory-stat__value { font-size: 14px; }
+  .victory-best { margin-top: 8px; font-size: 11px; }
+  .modal-actions { margin-top: 10px; gap: 6px; }
+  .modal-actions .btn { min-height: 42px; }
+
+  .screen .page-head { margin-bottom: 10px; }
+  .daily-layout { grid-template-columns: 1fr 1fr; }
+  .daily-hero { padding: 18px; }
+  .daily-hero h1 { font-size: 24px; }
+  .stats-columns { grid-template-columns: 1fr 1fr; }
+  .stat-cards { grid-template-columns: repeat(4, 1fr); }
+  .editor-layout { grid-template-columns: 1fr 280px; }
+  .editor-side { max-width: none; }
+}
+
+/* Very short desktop windows */
+@media (max-height: 700px) and (min-width: 1001px) {
+  .game-main .board-wrap { width: min(100%, 560px, calc(100dvh - 300px)); }
+  .home { padding: 0; }
+  .home__tagline { margin-top: 10px; }
+  .splash__inner { gap: 14px; }
+}
+
+/* Pointer-coarse tweaks */
+@media (pointer: coarse) {
+  .block:hover .block__body { filter: none; }
+  .btn:hover { transform: none; }
+  .menu-btn:hover { transform: none; }
+}
+
+/* High contrast preference */
+@media (prefers-contrast: more) {
+  :root {
+    --cream: #fff9ee;
+    --cream-dim: #e4d3bb;
+    --gold: #ffd372;
+  }
+  .card, .menu-btn, .level-tile { border-width: 2px; }
+  .muted, .small { color: var(--cream-dim); }
+}

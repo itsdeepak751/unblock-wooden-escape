@@ -1,0 +1,9764 @@
+{
+  "version": 1,
+  "game": "UNBLOCK: Wooden Escape",
+  "generatedAt": "2026-11-18T11:04:03.679Z",
+  "seed": 20261118,
+  "levels": [
+    {
+      "id": 1,
+      "name": "First Light",
+      "difficulty": "Beginner",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 2
+      },
+      "par": 3,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 4,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Cedar Gate",
+      "difficulty": "Beginner",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 2
+      },
+      "par": 3,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 3,
+          "length": 3,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Loose Knot",
+      "difficulty": "Beginner",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 3
+      },
+      "par": 3,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Morning Oak",
+      "difficulty": "Beginner",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 2
+      },
+      "par": 3,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 5,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Soft Landing",
+      "difficulty": "Beginner",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 3
+      },
+      "par": 3,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 5,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Pine Whistle",
+      "difficulty": "Beginner",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 3
+      },
+      "par": 3,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 4,
+          "length": 3,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Sunlit Path",
+      "difficulty": "Beginner",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 2
+      },
+      "par": 3,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 4,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Little Sparrow",
+      "difficulty": "Beginner",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 3
+      },
+      "par": 3,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 5,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Warm Grain",
+      "difficulty": "Beginner",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 2
+      },
+      "par": 3,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 2,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Open Door",
+      "difficulty": "Beginner",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 2
+      },
+      "par": 4,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Acorn Trail",
+      "difficulty": "Beginner",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 3
+      },
+      "par": 4,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Honey Oak",
+      "difficulty": "Beginner",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 2
+      },
+      "par": 4,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Simple Song",
+      "difficulty": "Beginner",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 3
+      },
+      "par": 4,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 5,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Dewdrop",
+      "difficulty": "Beginner",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 3
+      },
+      "par": 4,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 5,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Kindling",
+      "difficulty": "Beginner",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 2
+      },
+      "par": 4,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 4,
+          "length": 3,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Ash & Amber",
+      "difficulty": "Beginner",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 3
+      },
+      "par": 4,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 3,
+          "y": 1,
+          "length": 3,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Quiet Grove",
+      "difficulty": "Beginner",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 2
+      },
+      "par": 5,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 1,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 6
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Maple Wink",
+      "difficulty": "Beginner",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 2
+      },
+      "par": 5,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "First Step",
+      "difficulty": "Beginner",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 3
+      },
+      "par": 5,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 6
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Golden Hour",
+      "difficulty": "Beginner",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 2
+      },
+      "par": 5,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 1,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Walnut Ways",
+      "difficulty": "Easy",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 3
+      },
+      "par": 6,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 5,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Robin's Knot",
+      "difficulty": "Easy",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 3
+      },
+      "par": 6,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 6
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Split Rail",
+      "difficulty": "Easy",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 2
+      },
+      "par": 6,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 3,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 4,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Copper Leaf",
+      "difficulty": "Easy",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 3
+      },
+      "par": 6,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 5,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Rustic Turn",
+      "difficulty": "Easy",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 2
+      },
+      "par": 6,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 5,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 7
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Hollow Log",
+      "difficulty": "Easy",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 2
+      },
+      "par": 6,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 5,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Cider Mill",
+      "difficulty": "Easy",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 3
+      },
+      "par": 6,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 4,
+          "length": 3,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Bramble Gate",
+      "difficulty": "Easy",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 2
+      },
+      "par": 6,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 3,
+          "length": 3,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 4,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 0
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Sawdust Trail",
+      "difficulty": "Easy",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 3
+      },
+      "par": 6,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 5,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Autumn Post",
+      "difficulty": "Easy",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 3
+      },
+      "par": 6,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 3,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Willow Bend",
+      "difficulty": "Easy",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 2
+      },
+      "par": 6,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 5,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Twisted Pine",
+      "difficulty": "Easy",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 3
+      },
+      "par": 7,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Barn Latch",
+      "difficulty": "Easy",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 2
+      },
+      "par": 7,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Hearthside",
+      "difficulty": "Easy",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 2
+      },
+      "par": 7,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 4,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Root Cellar",
+      "difficulty": "Easy",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 3
+      },
+      "par": 8,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 5,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Carpenter's Rest",
+      "difficulty": "Easy",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 2
+      },
+      "par": 9,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 1,
+          "length": 3,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Lantern Lane",
+      "difficulty": "Easy",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 3
+      },
+      "par": 9,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Mill Wheel",
+      "difficulty": "Easy",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 3
+      },
+      "par": 9,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 4,
+          "length": 3,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Chestnut Row",
+      "difficulty": "Easy",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 2
+      },
+      "par": 10,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 4,
+          "length": 3,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Peg & Groove",
+      "difficulty": "Easy",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 3
+      },
+      "par": 10,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Ironbark",
+      "difficulty": "Intermediate",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 2
+      },
+      "par": 10,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "The Long Grain",
+      "difficulty": "Intermediate",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 2
+      },
+      "par": 10,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 3,
+          "length": 3,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Mahogany Maze",
+      "difficulty": "Intermediate",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 3
+      },
+      "par": 10,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 2,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 4,
+          "length": 3,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Joiner's Riddle",
+      "difficulty": "Intermediate",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 2
+      },
+      "par": 10,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 2,
+          "length": 3,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 5,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Cider Press",
+      "difficulty": "Intermediate",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 3
+      },
+      "par": 10,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Knot & Cross",
+      "difficulty": "Intermediate",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 3
+      },
+      "par": 10,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 2,
+          "length": 3,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Timber Wolf",
+      "difficulty": "Intermediate",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 2
+      },
+      "par": 10,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 5,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Cooper's Hoop",
+      "difficulty": "Intermediate",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 3
+      },
+      "par": 10,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 4,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 5,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 2,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Smokehouse",
+      "difficulty": "Intermediate",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 2
+      },
+      "par": 10,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Harrow Field",
+      "difficulty": "Intermediate",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 2
+      },
+      "par": 11,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 4,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 3,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Candlewood",
+      "difficulty": "Intermediate",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 3
+      },
+      "par": 11,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 2,
+          "length": 3,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "name": "The Turning",
+      "difficulty": "Intermediate",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 2
+      },
+      "par": 11,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 1,
+          "length": 3,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 5,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Blackthorn",
+      "difficulty": "Intermediate",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 3
+      },
+      "par": 12,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 5,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Yew & Vine",
+      "difficulty": "Intermediate",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 3
+      },
+      "par": 12,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Plane Truth",
+      "difficulty": "Intermediate",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 2
+      },
+      "par": 12,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 4,
+          "length": 3,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Dovetail Dance",
+      "difficulty": "Intermediate",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 3
+      },
+      "par": 12,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 5,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 3,
+          "y": 1,
+          "length": 3,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Hollow Heart",
+      "difficulty": "Intermediate",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 2
+      },
+      "par": 12,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 1,
+          "length": 3,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 4,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Riven Oak",
+      "difficulty": "Intermediate",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 2
+      },
+      "par": 13,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 2,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "name": "The Warden",
+      "difficulty": "Intermediate",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 3
+      },
+      "par": 13,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Splintered Sun",
+      "difficulty": "Intermediate",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 2
+      },
+      "par": 15,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 5,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Mahogany Snare",
+      "difficulty": "Advanced",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 3
+      },
+      "par": 15,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 5,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "name": "The Cabinetmaker",
+      "difficulty": "Advanced",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 3
+      },
+      "par": 15,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "name": "Dark Grain",
+      "difficulty": "Advanced",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 2
+      },
+      "par": 15,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 2,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 5,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 3,
+          "y": 3,
+          "length": 3,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "name": "Burl & Bone",
+      "difficulty": "Advanced",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 3
+      },
+      "par": 15,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 5,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 3,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "name": "Ebony Lattice",
+      "difficulty": "Advanced",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 2
+      },
+      "par": 15,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 3,
+          "y": 4,
+          "length": 3,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 4,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "name": "The Long Winter",
+      "difficulty": "Advanced",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 2
+      },
+      "par": 15,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 1,
+          "length": 3,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "name": "Warden's Ledger",
+      "difficulty": "Advanced",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 3
+      },
+      "par": 16,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 4,
+          "length": 3,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "name": "Hammerfall",
+      "difficulty": "Advanced",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 2
+      },
+      "par": 16,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "name": "Ironwood Vault",
+      "difficulty": "Advanced",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 3
+      },
+      "par": 16,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "name": "The Gilded Cage",
+      "difficulty": "Advanced",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 3
+      },
+      "par": 16,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 5,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "name": "Rootbound",
+      "difficulty": "Advanced",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 2
+      },
+      "par": 16,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 5,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 3,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 2,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "name": "Shipwright's Sin",
+      "difficulty": "Advanced",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 3
+      },
+      "par": 17,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 3,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 5,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 0,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "name": "Cinder & Oak",
+      "difficulty": "Advanced",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 2
+      },
+      "par": 17,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 1,
+          "length": 3,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 5,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 5,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "name": "The Lock Keeper",
+      "difficulty": "Advanced",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 2
+      },
+      "par": 17,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "name": "Heartwood",
+      "difficulty": "Advanced",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 3
+      },
+      "par": 17,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 3,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 1,
+          "y": 3,
+          "length": 3,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "name": "Master's Mark",
+      "difficulty": "Advanced",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 2
+      },
+      "par": 18,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 5,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 3,
+          "length": 3,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "name": "Silent Sawmill",
+      "difficulty": "Advanced",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 3
+      },
+      "par": 19,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 5,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 4
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "name": "The Third Joint",
+      "difficulty": "Advanced",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 3
+      },
+      "par": 20,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 5,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 2,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "name": "Deep Grain",
+      "difficulty": "Advanced",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 2
+      },
+      "par": 20,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 3,
+          "length": 3,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 3,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "name": "Timberline",
+      "difficulty": "Advanced",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 3
+      },
+      "par": 21,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 1,
+          "length": 3,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 3,
+          "y": 4,
+          "length": 3,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 3,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "name": "The Gilded Knot",
+      "difficulty": "Expert",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 2
+      },
+      "par": 21,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 4,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "name": "Old Growth",
+      "difficulty": "Expert",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 2
+      },
+      "par": 21,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "name": "The Final Grain",
+      "difficulty": "Expert",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 3
+      },
+      "par": 21,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 5,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 2,
+          "y": 3,
+          "length": 3,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "name": "Carpenter's Crown",
+      "difficulty": "Expert",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 2
+      },
+      "par": 21,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 3,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "name": "Aged Mahogany",
+      "difficulty": "Expert",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 3
+      },
+      "par": 21,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b13",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "name": "The Unmaking",
+      "difficulty": "Expert",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 3
+      },
+      "par": 21,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 1,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 3,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b13",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "name": "Blackwood Riddle",
+      "difficulty": "Expert",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 2
+      },
+      "par": 22,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 2,
+          "length": 3,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 5,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 1,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 2,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "name": "Master Joiner",
+      "difficulty": "Expert",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 3
+      },
+      "par": 22,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "name": "The Last Latch",
+      "difficulty": "Expert",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 2
+      },
+      "par": 22,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "name": "Ironbark Requiem",
+      "difficulty": "Expert",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 2
+      },
+      "par": 22,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 3,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 4,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "name": "Splintered Crown",
+      "difficulty": "Expert",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 3
+      },
+      "par": 22,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 5,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 2,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b13",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "name": "The Heartwood Vault",
+      "difficulty": "Expert",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 2
+      },
+      "par": 23,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 3,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "name": "Golden Mortise",
+      "difficulty": "Expert",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 3
+      },
+      "par": 23,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 4,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b13",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "name": "The Silent Guild",
+      "difficulty": "Expert",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 3
+      },
+      "par": 23,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 1,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b13",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "name": "Grain of Truth",
+      "difficulty": "Expert",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 2
+      },
+      "par": 23,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 5,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 4,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 0,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b13",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "name": "Elderwood",
+      "difficulty": "Expert",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 3
+      },
+      "par": 24,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 5,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 1,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "name": "The Hundredth Knot",
+      "difficulty": "Expert",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 2
+      },
+      "par": 24,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 5,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "name": "Unblocked",
+      "difficulty": "Expert",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 2
+      },
+      "par": 26,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 4,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "name": "Cabinet of Echoes",
+      "difficulty": "Expert",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 3
+      },
+      "par": 27,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 5,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 4,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "name": "Wooden Escape",
+      "difficulty": "Expert",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 2
+      },
+      "par": 34,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 1,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 2,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        }
+      ]
+    }
+  ]
+}

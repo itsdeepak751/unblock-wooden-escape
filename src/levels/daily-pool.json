@@ -1,0 +1,4555 @@
+{
+  "version": 1,
+  "levels": [
+    {
+      "id": "daily-1",
+      "name": "Daily 1",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 3
+      },
+      "par": 8,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": "daily-2",
+      "name": "Daily 2",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 2
+      },
+      "par": 14,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 5,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": "daily-3",
+      "name": "Daily 3",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 2
+      },
+      "par": 10,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 4,
+          "length": 3,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 5,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        }
+      ]
+    },
+    {
+      "id": "daily-4",
+      "name": "Daily 4",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 2
+      },
+      "par": 10,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 5,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 3,
+          "y": 4,
+          "length": 3,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 0,
+          "y": 1,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": "daily-5",
+      "name": "Daily 5",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 2
+      },
+      "par": 9,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 4,
+          "length": 3,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": "daily-6",
+      "name": "Daily 6",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 3
+      },
+      "par": 10,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 1,
+          "length": 3,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        }
+      ]
+    },
+    {
+      "id": "daily-7",
+      "name": "Daily 7",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 3
+      },
+      "par": 8,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 4,
+          "length": 3,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 2,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": "daily-8",
+      "name": "Daily 8",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 3
+      },
+      "par": 9,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 3,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": "daily-9",
+      "name": "Daily 9",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 3
+      },
+      "par": 13,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 4,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 3,
+          "length": 3,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        }
+      ]
+    },
+    {
+      "id": "daily-10",
+      "name": "Daily 10",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 2
+      },
+      "par": 15,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": "daily-11",
+      "name": "Daily 11",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 2
+      },
+      "par": 11,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 2,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": "daily-12",
+      "name": "Daily 12",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 2
+      },
+      "par": 8,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 1,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 3,
+          "length": 3,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 2,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 5,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": "daily-13",
+      "name": "Daily 13",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 2
+      },
+      "par": 10,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 3,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": "daily-14",
+      "name": "Daily 14",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 3
+      },
+      "par": 8,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 2,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 4,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        }
+      ]
+    },
+    {
+      "id": "daily-15",
+      "name": "Daily 15",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 3
+      },
+      "par": 8,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 1,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 5,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        }
+      ]
+    },
+    {
+      "id": "daily-16",
+      "name": "Daily 16",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 3
+      },
+      "par": 9,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 2,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 4,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": "daily-17",
+      "name": "Daily 17",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 3
+      },
+      "par": 10,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 2,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 5,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": "daily-18",
+      "name": "Daily 18",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 2
+      },
+      "par": 9,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": "daily-19",
+      "name": "Daily 19",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 2
+      },
+      "par": 8,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 2,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 5,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": "daily-20",
+      "name": "Daily 20",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 2
+      },
+      "par": 19,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 5,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        }
+      ]
+    },
+    {
+      "id": "daily-21",
+      "name": "Daily 21",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 2
+      },
+      "par": 8,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 5,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": "daily-22",
+      "name": "Daily 22",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 3
+      },
+      "par": 8,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": "daily-23",
+      "name": "Daily 23",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 3
+      },
+      "par": 12,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 5,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 4,
+          "length": 3,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": "daily-24",
+      "name": "Daily 24",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 3
+      },
+      "par": 12,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": "daily-25",
+      "name": "Daily 25",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 3
+      },
+      "par": 12,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 4,
+          "length": 3,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        }
+      ]
+    },
+    {
+      "id": "daily-26",
+      "name": "Daily 26",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 2
+      },
+      "par": 9,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 5,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 2,
+          "length": 3,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": "daily-27",
+      "name": "Daily 27",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 2
+      },
+      "par": 12,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 3,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 3,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        }
+      ]
+    },
+    {
+      "id": "daily-28",
+      "name": "Daily 28",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 2
+      },
+      "par": 10,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 3,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 5,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": "daily-29",
+      "name": "Daily 29",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 2
+      },
+      "par": 10,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 2,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 2,
+          "y": 2,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": "daily-30",
+      "name": "Daily 30",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 3
+      },
+      "par": 9,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 1,
+          "length": 3,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 5,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 3,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": "daily-31",
+      "name": "Daily 31",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 3
+      },
+      "par": 8,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 5,
+          "y": 3,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 5,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 1,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": "daily-32",
+      "name": "Daily 32",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 3
+      },
+      "par": 9,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 2,
+          "length": 3,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": "daily-33",
+      "name": "Daily 33",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 3
+      },
+      "par": 9,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 4,
+          "length": 3,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        }
+      ]
+    },
+    {
+      "id": "daily-34",
+      "name": "Daily 34",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 2
+      },
+      "par": 17,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": "daily-35",
+      "name": "Daily 35",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 2
+      },
+      "par": 8,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 3,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 1,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        }
+      ]
+    },
+    {
+      "id": "daily-36",
+      "name": "Daily 36",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 2
+      },
+      "par": 11,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 4,
+          "length": 3,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": "daily-37",
+      "name": "Daily 37",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 2
+      },
+      "par": 9,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 5,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 0,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 0
+        }
+      ]
+    },
+    {
+      "id": "daily-38",
+      "name": "Daily 38",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 3
+      },
+      "par": 8,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 1,
+          "length": 3,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        }
+      ]
+    },
+    {
+      "id": "daily-39",
+      "name": "Daily 39",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 3
+      },
+      "par": 11,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 4,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 5,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 3,
+          "y": 2,
+          "length": 3,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 2,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        }
+      ]
+    },
+    {
+      "id": "daily-40",
+      "name": "Daily 40",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 3
+      },
+      "par": 11,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 0,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 4,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 4,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 5,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        }
+      ]
+    },
+    {
+      "id": "daily-41",
+      "name": "Daily 41",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 3
+      },
+      "par": 11,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 1,
+          "length": 3,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 2,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 2,
+          "y": 3,
+          "length": 2,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 5,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b11",
+          "x": 2,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 3
+        },
+        {
+          "id": "b12",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        }
+      ]
+    },
+    {
+      "id": "daily-42",
+      "name": "Daily 42",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "top",
+        "col": 2
+      },
+      "par": 8,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 0,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 5,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        }
+      ]
+    },
+    {
+      "id": "daily-43",
+      "name": "Daily 43",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "left",
+        "row": 2
+      },
+      "par": 8,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 2,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 3,
+          "y": 4,
+          "length": 2,
+          "orientation": "h",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 1,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 0,
+          "y": 1,
+          "length": 3,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        }
+      ]
+    },
+    {
+      "id": "daily-44",
+      "name": "Daily 44",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "right",
+        "row": 2
+      },
+      "par": 12,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 1,
+          "y": 2,
+          "length": 2,
+          "orientation": "h",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 1,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 5,
+          "y": 3,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 0,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 2,
+          "y": 4,
+          "length": 3,
+          "orientation": "h",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 0,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 3,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 3,
+          "y": 5,
+          "length": 3,
+          "orientation": "h",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 3,
+          "y": 0,
+          "length": 3,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        }
+      ]
+    },
+    {
+      "id": "daily-45",
+      "name": "Daily 45",
+      "cols": 6,
+      "rows": 6,
+      "exit": {
+        "side": "bottom",
+        "col": 2
+      },
+      "par": 9,
+      "blocks": [
+        {
+          "id": "t",
+          "x": 2,
+          "y": 1,
+          "length": 2,
+          "orientation": "v",
+          "target": true,
+          "tone": 0
+        },
+        {
+          "id": "b1",
+          "x": 1,
+          "y": 5,
+          "length": 2,
+          "orientation": "h",
+          "tone": 1
+        },
+        {
+          "id": "b2",
+          "x": 4,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        },
+        {
+          "id": "b3",
+          "x": 3,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 3
+        },
+        {
+          "id": "b4",
+          "x": 5,
+          "y": 2,
+          "length": 3,
+          "orientation": "v",
+          "tone": 4
+        },
+        {
+          "id": "b5",
+          "x": 0,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 5
+        },
+        {
+          "id": "b6",
+          "x": 4,
+          "y": 0,
+          "length": 2,
+          "orientation": "h",
+          "tone": 6
+        },
+        {
+          "id": "b7",
+          "x": 1,
+          "y": 3,
+          "length": 3,
+          "orientation": "h",
+          "tone": 7
+        },
+        {
+          "id": "b8",
+          "x": 4,
+          "y": 4,
+          "length": 2,
+          "orientation": "v",
+          "tone": 0
+        },
+        {
+          "id": "b9",
+          "x": 1,
+          "y": 0,
+          "length": 2,
+          "orientation": "v",
+          "tone": 1
+        },
+        {
+          "id": "b10",
+          "x": 0,
+          "y": 2,
+          "length": 2,
+          "orientation": "v",
+          "tone": 2
+        }
+      ]
+    }
+  ]
+}

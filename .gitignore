@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+release/
+
+# Test artefacts
+playwright-report/
+test-results/
+coverage/
+
+# Local build toolchain (portable JDK + Android SDK, not committed)
+.toolchain/
+
+# Wrangler/Cloudflare local state
+.wrangler/
+
+# Android signing material
+*.keystore
+*.jks
+keystore.properties
+
+# Native platform build caches (the platform folders themselves are generated)
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/.cxx/
+*.iml
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+*.log
